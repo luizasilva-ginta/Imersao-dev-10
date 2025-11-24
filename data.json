@@ -1,0 +1,51 @@
+[
+{
+    "nome": "Renascimento",
+    "descrição": "Termo geralmente usado para períodos que remontam à cultura da Antiguidade Clássica.",
+    "ano": "1300-1700",
+    "link": "https://artsandculture.google.com/entity/renascimento/m06cvx?categoryId=art-movement&hl=pt-BR"
+},
+{
+    "nome": "Barroco",
+    "descrição": "O estilo europeu predominante nas artes visuais do século XVII e da primeira metade do século XVIII.",
+    "ano": "1600-1725",
+    "link": "https://artsandculture.google.com/entity/barroco/m0194x?categoryId=art-movement&hl=pt-BR"
+},
+{
+    "nome": "Rococó",
+    "descrição": "Estilo que se desenvolveu no século XVIII, conhecido por sua leveza, elegância e uso de cores claras, curvas e ornamentação baseada na natureza. [1, 4, 6]",
+    "ano": "1720-1780",
+    "link": "https://artsandculture.google.com/entity/rococ%C3%B3/m06f41?hl=pt-BR"
+},
+{
+    "nome": "Impressionismo",
+    "descrição": "Movimento que surgiu na França no século XIX, caracterizado por pinceladas soltas e ênfase na representação da luz e do movimento. [8, 24, 29]",
+    "ano": "1860-1900",
+    "link": "https://artsandculture.google.com/entity/impressionismo/m03_r0?hl=pt-BR"
+},
+{
+    "nome": "Expressionismo",
+    "descrição": "Vanguarda artística surgida na Alemanha no início do século XX, que buscava expressar os sentimentos e as emoções do artista, muitas vezes através da distorção da realidade. [11, 12, 33]",
+    "ano": "1905-1930",
+    "link": "https://artsandculture.google.com/entity/expressionismo/m02l34?hl=pt-BR"
+},
+{
+    "nome": "Cubismo",
+    "descrição": "Movimento de vanguarda que revolucionou a arte europeia, caracterizado pela fragmentação das formas e pela representação de múltiplos pontos de vista simultaneamente. [16, 21, 22]",
+    "ano": "1907-1914",
+    "link": "https://artsandculture.google.com/entity/cubismo/m01xbg?hl=pt-BR"
+},
+{
+    "nome": "Surrealismo",
+    "descrição": "Movimento artístico e literário que surgiu em Paris na década de 1920, focado em explorar o inconsciente e o mundo dos sonhos. [2, 3, 36]",
+    "ano": "1924-1960",
+    "link": "https://artsandculture.google.com/entity/surrealismo/m075bv?hl=pt-BR"
+},
+{
+    "nome": "Arte Moderna",
+    "descrição": "Termo que se refere às expressões artísticas da segunda metade do século XIX até meados do século XX, marcadas pelo rompimento com as regras tradicionais. [7, 13, 15]",
+    "ano": "1850-1950",
+    "link": "https://artsandculture.google.com/entity/arte-moderna/m0j2p?hl=pt-BR"
+}
+
+]
